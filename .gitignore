@@ -1,0 +1,27 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local machine configuration
+local.properties
+
+# Android Studio and IDE files
+.idea/
+*.iml
+
+# Gradle files
+.gradle/
+**/build/
+
+# Native build files
+.externalNativeBuild/
+.cxx/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Generated files
+captures/

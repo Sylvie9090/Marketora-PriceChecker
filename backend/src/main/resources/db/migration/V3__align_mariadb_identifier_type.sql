@@ -1,0 +1,2 @@
+ALTER TABLE user_accounts
+    MODIFY id VARCHAR(36) NOT NULL;

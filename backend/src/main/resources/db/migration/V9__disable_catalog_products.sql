@@ -1,0 +1,2 @@
+ALTER TABLE catalog_products
+    ADD COLUMN enabled BOOLEAN NOT NULL DEFAULT TRUE;

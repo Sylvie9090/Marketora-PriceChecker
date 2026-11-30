@@ -1,0 +1,2 @@
+ALTER TABLE user_accounts
+    ADD COLUMN status VARCHAR(16) NOT NULL DEFAULT 'ACTIVE';
